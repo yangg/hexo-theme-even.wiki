@@ -1,1 +1,1 @@
-[ ] overwrite `$code-type-list` to reduce CSS filesize
+- [ ] overwrite `$code-type-list` to reduce CSS filesize
